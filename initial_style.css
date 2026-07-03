@@ -1,40 +1,36 @@
 /* ==========================================================
-   DESIGN TOKENS — "The Portfolio Dossier" Aesthetic (Base)
+   DESIGN TOKENS — Custom Root Variables
    ========================================================== */
-   :root {
-    /* From first block (kept as primary) */
-    --ink: #0B1420;
-    --ink-muted: #16212F;
-    --porcelain: #FBFAF7;
-    --stone: #F1EEE6;
-    --brass: #A47B3F;
-    --brass-light: #C79A57;
-    --text-ink: #1C2530;
-    --text-muted: #667080;
-    --text-on-dark: #C9D2DC;
-    --line: rgba(11, 20, 32, 0.12);
-    --line-dark: rgba(255, 255, 255, 0.12);
-    --shadow-doc: 0 30px 70px rgba(11, 20, 32, 0.06), 0 8px 24px rgba(11, 20, 32, 0.04);
-    --font-serif: 'Fraunces', serif;
-    --font-sans: 'Inter', sans-serif;
-    --font-mono: 'IBM Plex Mono', monospace;
-
-    /* Added from second block (unique variables) */
-    --ivory: #FAF8F4;
-    --alabaster: #F2EFE9;
-    --gold: #AF8B52;
-    --gold-light: #C9A975;
-    --line-heavy: rgba(20, 25, 32, 0.15);
-    --shadow-premium: 0 40px 90px rgba(20, 25, 32, 0.06), 0 12px 32px rgba(20, 25, 32, 0.03);
+:root {
+  /* Primary & Secondary Colors */
+  --primary-color: #A47B3F;
+  --secondary-color: #F1EEE6;
+  
+  /* Text Colors */
+  --text-dark: #1C2530;
+  --text-light: #C9D2DC;
+  --text-muted: #667080;
+  
+  /* Border Colors */
+  --border-dark: rgba(11, 20, 32, 0.12);
+  --border-light: rgba(255, 255, 255, 0.12);
+  
+  /* Background Colors */
+  --bg-dark: #0B1420;
+  --bg-light: #FBFAF7;
+  
+  /* Fonts */
+  --primary-font: 'Fraunces', serif;
+  --secondary-font: 'Inter', sans-serif;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 
 body {
-    font-family: var(--font-sans);
-    background: var(--porcelain);
-    color: var(--text-ink);
+    font-family: var(--secondary-font);
+    background: var(--bg-light);
+    color: var(--text-dark);
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
     font-size: 18px;
@@ -50,15 +46,15 @@ img { max-width: 100%; height: auto; display: block; }
 }
 
 .section-padding { padding: 80px 0; }
-.bg-stone { background-color: var(--stone); }
-.bg-ink { background: var(--ink); color: #fff; }
+.bg-stone { background-color: #F1EEE6; }
+.bg-ink { background: var(--bg-dark); color: #fff; }
 
 /* ── Micro-Typography Styles ─────────────────────────────── */
 .mono-label {
-    font-family:var(--font-serif);
+    font-family:var(--primary-font);
     letter-spacing: 1px;
     text-transform: uppercase;
-    color: var(--gold);
+    color: var(--primary-color);
         font-size: 16px;
 
 }
@@ -67,12 +63,12 @@ img { max-width: 100%; height: auto; display: block; }
     display: flex;
     align-items: center;
     gap: 14px;
-    font-family: var(--font-serif);
+    font-family: var(--primary-font);
     font-size: 16px;
     font-weight: 500;
     letter-spacing: 1px;
     text-transform: uppercase;
-    color: var(--brass);
+    color: var(--primary-color);
     margin-bottom: 24px;
 }
 
@@ -80,18 +76,18 @@ img { max-width: 100%; height: auto; display: block; }
     content: '';
     width: 24px;
     height: 1px;
-    background: var(--brass);
+    background: var(--primary-color);
     display: inline-block;
 }
 
-.bg-ink .eyebrow-doc { color: var(--brass-light); }
-.bg-ink .eyebrow-doc::before { background: var(--brass-light); }
+.bg-ink .eyebrow-doc { color: var(--primary-color); }
+.bg-ink .eyebrow-doc::before { background: var(--primary-color); }
 
 /* ── Structural Headings ─────────────────────────────────── */
 h1, h2, h3, h4, h5 {
-    font-family: var(--font-serif);
+    font-family: var(--primary-font);
     font-weight: 500;
-    color: var(--ink);
+    color: var(--bg-dark);
     line-height: 1.2;
 }
 
@@ -107,7 +103,7 @@ h1, h2, h3, h4, h5 {
 .title-doc em, .title-doc .hl {
     font-style: italic;
     font-weight: 400;
-    color: var(--brass);
+    color: var(--primary-color);
 }
 
 .desc-doc {
@@ -116,32 +112,32 @@ h1, h2, h3, h4, h5 {
     color: var(--text-muted);
 }
 
-.bg-ink .desc-doc { color: var(--text-on-dark); }
+.bg-ink .desc-doc { color: var(--text-light); }
 
 /* ── Interactive Actions ─────────────────────────────────── */
 .btn-doc {
     display: inline-flex;
     align-items: center;
     gap: 12px;
-    font-family:var(--font-serif);
+    font-family:var(--primary-font);
     font-size: 14px;
     font-weight: 500;
     letter-spacing: 0.16em;
     text-transform: uppercase;
     padding: 16px 32px;
-    border: 1px solid var(--ink);
-    color: var(--ink);
+    border: 1px solid var(--bg-dark);
+    color: var(--bg-dark);
     background: transparent;
     transition: background .3s ease, color .3s ease, border-color .3s ease, transform .3s ease;
 }
 
-.btn-doc:hover { background: var(--ink); color: #fff; transform: translateY(-2px); }
-.btn-doc.filled { background: var(--ink); color: #fff; }
-.btn-doc.filled:hover { background: var(--brass); border-color: var(--brass); color: #fff; }
+.btn-doc:hover { background: var(--bg-dark); color: #fff; transform: translateY(-2px); }
+.btn-doc.filled { background: var(--bg-dark); color: #fff; }
+.btn-doc.filled:hover { background: var(--primary-color); border-color: var(--primary-color); color: #fff; }
 
 .btn-doc.on-dark { border-color: rgba(255,255,255,0.3); color: #fff; }
-.btn-doc.on-dark:hover { background: var(--brass); border-color: var(--brass); color: #fff; }
-.btn-doc.on-dark.filled { background: var(--brass); border-color: var(--brass); color: #fff; }
+.btn-doc.on-dark:hover { background: var(--primary-color); border-color: var(--primary-color); color: #fff; }
+.btn-doc.on-dark.filled { background: var(--primary-color); border-color: var(--primary-color); color: #fff; }
 .btn-doc.on-dark.filled:hover { background: #fff; border-color: #fff; color: var(--ink); }
 
 /* ── Cinematic Reveal Engine ──────────────────────────────── */
@@ -262,7 +258,7 @@ h1, h2, h3, h4, h5 {
 
 
 /* ---- Additional Backgrounds & Eyebrows ---- */
-.bg-alabaster { background-color: var(--alabaster); }
+.bg-alabaster { background-color: #FAF8F4; }
 .eyebrow-container {
     display: flex;
     align-items: center;
@@ -272,7 +268,7 @@ h1, h2, h3, h4, h5 {
 .eyebrow-line {
     width: 32px;
     height: 1px;
-    background: var(--gold);
+    background: var(--primary-color);
 }
 
 /* ---- Alternative Button Style (btn-premium) ---- */
@@ -280,14 +276,14 @@ h1, h2, h3, h4, h5 {
     display: inline-flex;
     align-items: center;
     gap: 12px;
-    font-family:var(--font-serif);
+    font-family:var(--primary-font);
      font-size: 12px;
     font-weight: 500;
     letter-spacing: 0.16em;
     text-transform: uppercase;
     padding: 18px 36px;
-    border: 1px solid var(--ink);
-    color: var(--ink);
+    border: 1px solid var(--bg-dark);
+    color: var(--bg-dark);
     background: transparent;
     position: relative;
     z-index: 1;
@@ -297,7 +293,7 @@ h1, h2, h3, h4, h5 {
     content: '';
     position: absolute;
     inset: 0;
-    background: var(--ink);
+    background: var(--bg-dark);
     transform: scaleX(0);
     transform-origin: right;
     z-index: -1;
@@ -305,7 +301,7 @@ h1, h2, h3, h4, h5 {
 }
 .btn-premium:hover {
     color: #fff;
-    border-color: var(--ink);
+    border-color: var(--bg-dark);
     transform: translateY(-2px);
 }
 .btn-premium:hover::before {
@@ -313,26 +309,26 @@ h1, h2, h3, h4, h5 {
     transform-origin: left;
 }
 .btn-premium.filled {
-    background: var(--ink);
+    background: var(--bg-dark);
     color: #fff;
 }
 .btn-premium.filled::before {
-    background: var(--gold);
+    background: var(--primary-color);
 }
 .btn-premium.filled:hover {
-    border-color: var(--gold);
+    border-color: var(--primary-color);
 }
 .btn-premium.on-dark {
     border-color: rgba(255,255,255,0.25);
     color: #fff;
 }
 .btn-premium.on-dark::before {
-    background: var(--gold);
+    background: var(--primary-color);
 }
 .btn-premium.on-dark.filled {
-    background: var(--gold);
-    border-color: var(--gold);
-    color: var(--ink);
+    background: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--bg-dark);
 }
 .btn-premium.on-dark.filled::before {
     background: #fff;
