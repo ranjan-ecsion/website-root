@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PremierPM — Private Portfolio Management</title>
+
+    <!-- Core Layout Engine: Bootstrap 5 Grid & Collapse Only -->
+    <!-- Signature Typography System -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <!-- UI Icon Architecture -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="initial_style.css">
+</head>
+<body>
+<?php require 'componants/header.php'; ?>
+
+    <!-- Run-time Wayfinding Index Rail -->
+   
+
+    <!-- Hero / Dossier Presentation Cover -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 fade-up">
+                    <div class="eyebrow-doc">Private Portfolio Management — Est. 2006</div>
+                    <h1>
+                        Real estate is patient capital.<br />We are its <span class="hl">stewards</span>.
+                    </h1>
+                    <p class="desc-doc mb-4">
+                        PremierPM manages single-family homes, multifamily buildings, and boutique commercial assets for owners who think in decades. One dedicated manager per portfolio. Full financial transparency. Nothing routed through a call center.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3 mt-4">
+                        <a href="#cta" class="btn-doc filled">Request Consultation</a>
+                        <a href="#capabilities" class="btn-doc">View Capabilities</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-frame fade-up delay-1">
+                        <img src="./assets/img/hero-banner-01.webp" alt="Managed portfolio asset, Madison Avenue" />
+                        <span class="corner corner-tl"></span>
+                        <span class="corner corner-tr"></span>
+                        <span class="corner corner-bl"></span>
+                        <span class="corner corner-br"></span>
+                    </div>
+                    <p class="hero-caption fade-up delay-2">Fig. 01 — Portfolio Asset, Madison Avenue</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Operational Ledger Strip -->
+    <section class="ledger-strip">
+        <div class="container">
+            <div class="ledger-header fade-up">Portfolio Record — As of Q2 2026</div>
+            <div class="row g-4 justify-content-between">
+                <div class="col-6 col-md-3 ledger-item fade-up">
+                    <div class="ledger-figure">$2.4B+</div>
+                    <div class="ledger-label">Assets Managed</div>
+                </div>
+                <div class="col-6 col-md-3 ledger-item fade-up delay-1">
+                    <div class="ledger-figure">5,140</div>
+                    <div class="ledger-label">Active Units</div>
+                </div>
+                <div class="col-6 col-md-3 ledger-item fade-up delay-2">
+                    <div class="ledger-figure">98.4%</div>
+                    <div class="ledger-label">Avg Occupancy</div>
+                </div>
+                <div class="col-6 col-md-3 ledger-item fade-up delay-3">
+                    <div class="ledger-figure">20</div>
+                    <div class="ledger-label">Years Operating</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scope Matrix Selection Schedule -->
+    <section class="section-padding" id="capabilities">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-md-6 fade-up">
+                    <div class="capabilities-head">
+                        <div class="eyebrow-doc">Scope of Services</div>
+                        <h2 class="title-doc">Six disciplines.<br />One point of <span class="hl">contact</span>.</h2>
+                        <p class="desc-doc">Every parameter is managed directly by the principal single-source strategist assigned to your properties. No routing loops, no ticketing handoffs.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 fade-up delay-1">
+                    <div class="capability-list" id="capabilityList">
+                        <div class="capability-preview" id="capabilityPreview"></div>
+
+                        <div class="capability-row" data-preview="https://images.unsplash.com/photo-1460317442991-0ec209397118?q=80&w=500&auto=format&fit=crop&crop=entropy">
+                            <span class="capability-ref">§ 01</span>
+                            <div class="capability-body">
+                                <h3 class="capability-title">Tenant Placement</h3>
+                                <p class="capability-desc">Comprehensive historic parameters analysis, full credit evaluation, and verified employment tracing arrays.</p>
+                            </div>
+                            <i class="bi bi-arrow-right capability-arrow"></i>
+                        </div>
+
+                        <div class="capability-row" data-preview="https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=500&auto=format&fit=crop&crop=entropy">
+                            <span class="capability-ref">§ 02</span>
+                            <div class="capability-body">
+                                <h3 class="capability-title">Maintenance Repairs</h3>
+                                <p class="capability-desc">A carefully vetted private guild framework of licensed partners. Full dynamic photographic audits executed on every work order.</p>
+                            </div>
+                            <i class="bi bi-arrow-right capability-arrow"></i>
+                        </div>
+
+                        <div class="capability-row" data-preview="https://images.unsplash.com/photo-1460317442991-0ec209397118?q=80&w=500&auto=format&fit=crop&crop=focalpoint&fp-x=0.7">
+                            <span class="capability-ref">§ 03</span>
+                            <div class="capability-body">
+                                <h3 class="capability-title">Financial Reporting</h3>
+                                <p class="capability-desc">High-clarity monthly ledger distributions, real-time secure dashboard systems, and automated certified multi-tier fiscal exports.</p>
+                            </div>
+                            <i class="bi bi-arrow-right capability-arrow"></i>
+                        </div>
+
+                        <div class="capability-row" data-preview="https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=500&auto=format&fit=crop&crop=focalpoint&fp-x=0.3">
+                            <span class="capability-ref">§ 04</span>
+                            <div class="capability-body">
+                                <h3 class="capability-title">Marketing Leasing</h3>
+                                <p class="capability-desc">Bespoke architectural photography assets, private showings arranged exclusively via managed invitations, and curated placement indexing.</p>
+                            </div>
+                            <i class="bi bi-arrow-right capability-arrow"></i>
+                        </div>
+
+                        <div class="capability-row" data-preview="https://images.unsplash.com/photo-1460317442991-0ec209397118?q=80&w=500&auto=format&fit=crop&crop=bottom">
+                            <span class="capability-ref">§ 05</span>
+                            <div class="capability-body">
+                                <h3 class="capability-title">Legal Compliance</h3>
+                                <p class="capability-desc">Continuous regulatory monitoring ensuring baseline operations perfectly conform to regional legislative structures and zoning ordinances.</p>
+                            </div>
+                            <i class="bi bi-arrow-right capability-arrow"></i>
+                        </div>
+
+                        <div class="capability-row" data-preview="https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=500&auto=format&fit=crop&crop=top">
+                            <span class="capability-ref">§ 06</span>
+                            <div class="capability-body">
+                                <h3 class="capability-title">Portfolio Strategy</h3>
+                                <p class="capability-desc">Structured predictive review reporting, rent ceiling positioning maps, and optimized lifecycle valuation advising.</p>
+                            </div>
+                            <i class="bi bi-arrow-right capability-arrow"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Structural Philosophy / Approach -->
+    <section class="section-padding bg-stone" id="philosophy">
+        <div class="container">
+            <div class="row justify-content-center text-center mb-5">
+                <div class="col-lg-8 fade-up">
+                    <div class="eyebrow-doc justify-content-center">Our Approach</div>
+                    <h2 class="title-doc">Built for owners who don't want a <span class="hl">part-time</span> manager.</h2>
+                </div>
+            </div>
+
+            <div class="row align-items-stretch g-5">
+                <div class="col-lg-6 order-lg-2">
+                    <div class="philosophy-image fade-up delay-1">
+                        <img src="./assets/img/0ur-approach.webp" alt="Architectural detail of a managed property" />
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-1 d-flex flex-column justify-content-center gap-4">
+                    <div class="philosophy-panel fade-up delay-1">
+                        <h4>One Manager, Not a Ticket Queue</h4>
+                        <p class="desc-doc">Direct continuous contact with the precise tactical asset coordinator who handles your structural configuration without administrative mediation.</p>
+                    </div>
+                    <div class="philosophy-panel fade-up delay-2">
+                        <h4>Reporting You'd Actually Read</h4>
+                        <p class="desc-doc">Unified single-view periodic summary layout formats delivering high-density visibility into performance metrics instantly.</p>
+                    </div>
+                    <div class="philosophy-panel fade-up delay-3">
+                        <h4>Paid to Keep Tenants, Not Churn Them</h4>
+                        <p class="desc-doc">Commission allocations map perfectly to realized occupancy performance results, shifting core values directly toward target duration retention.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Executive Council -->
+    <section class="section-padding" id="council">
+        <div class="container">
+            <div class="row justify-content-center text-center mb-5">
+                <div class="col-lg-8 fade-up">
+                    <div class="eyebrow-doc justify-content-center">Leadership</div>
+                    <h2 class="title-doc">The people who answer the <span class="hl">phone</span>.</h2>
+                    <p class="desc-doc max-width-md mx-auto">Four operational executives leading structural property management, legal frameworks, and private relations.</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-sm-6 col-lg-3 fade-up delay-1">
+                    <div class="council-card">
+                        <div class="council-photo-box">
+                            <img src="./assets/img/james-carter.webp" alt="James Carter" />
+                        </div>
+                        <h4>James Carter</h4>
+                        <span class="council-role">Managing Director &amp; Founder</span>
+                        <div class="council-social">
+                            <a href="#" aria-label="LinkedIn Profile"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" aria-label="X Profile"><i class="bi bi-twitter-x"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3 fade-up delay-2">
+                    <div class="council-card">
+                        <div class="council-photo-box">
+                            <img src="./assets/img/sarah-mitchell.webp" alt="Sarah Mitchell" />
+                        </div>
+                        <h4>Sarah Mitchell</h4>
+                        <span class="council-role">Head of Operations</span>
+                        <div class="council-social">
+                            <a href="#" aria-label="LinkedIn Profile"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" aria-label="X Profile"><i class="bi bi-twitter-x"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3 fade-up delay-3">
+                    <div class="council-card">
+                        <div class="council-photo-box">
+                            <img src="./assets/img/david-reynolds.webp" alt="David Reynolds" />
+                        </div>
+                        <h4>David Reynolds</h4>
+                        <span class="council-role">Senior Portfolio Counsel</span>
+                        <div class="council-social">
+                            <a href="#" aria-label="LinkedIn Profile"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" aria-label="X Profile"><i class="bi bi-twitter-x"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3 fade-up delay-4">
+                    <div class="council-card">
+                        <div class="council-photo-box">
+                            <img src="./assets/img/emily_torres.webp" alt="Emily Torres" />
+                        </div>
+                        <h4>Emily Torres</h4>
+                        <span class="council-role">Director of Private Relations</span>
+                        <div class="council-social">
+                            <a href="#" aria-label="LinkedIn Profile"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" aria-label="X Profile"><i class="bi bi-twitter-x"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Verified Client Track Record -->
+    <section class="section-padding bg-stone" id="record">
+        <div class="container">
+            <div class="row justify-content-center text-center mb-5">
+                <div class="col-lg-8 fade-up">
+                    <div class="eyebrow-doc justify-content-center">Client Record</div>
+                    <h2 class="title-doc">What owners say, <span class="hl">on record</span>.</h2>
+                </div>
+            </div>
+            <div class="row g-5">
+                <div class="col-lg-7 fade-up delay-1">
+                    <div class="record-feature">
+                        <span class="quote-mark">&ldquo;</span>
+                        <blockquote>PremierPM turned a handful of passive rentals into something that runs like an institutional portfolio. I see every number, every month, without asking twice.</blockquote>
+                        <div class="record-author">
+                            <img src="./assets/img/david-reynolds.webp" alt="Michael R." />
+                            <div>
+                                <h5>Michael R.</h5>
+                                <p>Principal Trust Partner</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 d-flex flex-column justify-content-center fade-up delay-2">
+                    <div class="record-minor">
+                        <blockquote>"I manage property from overseas. The reporting is the only reason that's possible without it becoming a second job."</blockquote>
+                        <div class="record-author">
+                        
+                             <img src="./assets/img/sarah-mitchell.webp" alt="Laura S." />
+                            <div>
+                                <h5>Laura S.</h5>
+                                <p>Multi-Unit Landlord</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="record-minor">
+                        <blockquote>"Vacancy timelines dropped to single digits within two quarters. That's the number that matters to me."</blockquote>
+                        <div class="record-author">
+                            <img src="./assets/img/james-carter.webp" alt="David K." />
+                            <div>
+                                <h5>David K.</h5>
+                                <p>Luxury Estate Developer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Structural Query Interface (FAQ) -->
+
+  <!-- ========== FAQ SECTION ========== -->
+  <section class="section-padding" id="faq">
+        <div class="container">
+            <!-- Heading -->
+            <div class="row justify-content-center">
+                <div class="col-12 text-center">
+                    <div class="eyebrow-doc justify-content-center">Common Questions</div>
+                    <h2 class="title-doc">Frequently asked, clearly <span class="hl">answered</span>.</h2>
+                </div>
+            </div>
+
+            <!-- Two‑column FAQ row -->
+            <div class="row mt-5">
+
+                <!-- LEFT COLUMN -->
+                <div class="col-sm-6">
+                    <div class="accordion faq-doc" id="faqLeft">
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" aria-expanded="false" data-target="#faq1">
+                                    <span class="faq-clause">01</span>
+                                    <span class="faq-q">What property types do you take on?</span>
+                                    <i class="fas fa-chevron-down toggle-icon"></i>
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse" data-parent="#faqLeft">
+                                <div class="accordion-body">
+                                    Single-family rentals, multifamily buildings, high-rise residential units, and select boutique commercial spaces. We're selective about scale, not asset type — if it needs active, hands-on management, we'll look at it.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" aria-expanded="false" data-target="#faq2">
+                                    <span class="faq-clause">02</span>
+                                    <span class="faq-q">How do you screen tenants?</span>
+                                    <i class="fas fa-chevron-down toggle-icon"></i>
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse" data-parent="#faqLeft">
+                                <div class="accordion-body">
+                                    Every applicant clears a nationwide background and eviction check, income verification at three times rent minimum, and two direct reference calls before an offer goes out — no exceptions, regardless of how urgent the vacancy is.
+                                </div>
+                            </div>
+                        </div>
+
+                    </div> <!-- /faqLeft -->
+                
+
+                <!-- RIGHT COLUMN -->
+               
+                    <div class="accordion faq-doc" id="faqRight">
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" aria-expanded="false" data-target="#faq3">
+                                    <span class="faq-clause">03</span>
+                                    <span class="faq-q">How will I know what's happening with my property?</span>
+                                    <i class="fas fa-chevron-down toggle-icon"></i>
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse" data-parent="#faqRight">
+                                <div class="accordion-body">
+                                    A one-page monthly statement, plus 24/7 access to an owner portal showing rent collected, expenses paid, and any open maintenance items — the same data we're looking at.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" aria-expanded="false" data-target="#faq4">
+                                    <span class="faq-clause">04</span>
+                                    <span class="faq-q">What do you charge?</span>
+                                    <i class="fas fa-chevron-down toggle-icon"></i>
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse" data-parent="#faqRight">
+                                <div class="accordion-body">
+                                    A fixed percentage of collected rent, billed monthly — never a flat retainer. If a unit sits vacant, we don't get paid for it either.
+                                </div>
+                            </div>
+                        </div>
+
+                    </div> <!-- /faqRight -->
+                </div> <!-- /col-sm-6 -->
+
+            </div> <!-- /row -->
+        </div> <!-- /container -->
+    </section>
+
+
+
+    <!-- Strategic Engagement Intakes -->
+    <section class="cta-doc bg-ink" id="cta">
+        <div class="container">
+            <div class="row align-items-start g-5">
+                <div class="col-lg-6 fade-up">
+                    <div class="eyebrow-doc">Portfolio Evaluation</div>
+                    <h2 class="title-doc">Start with a conversation,<br />not a <span class="hl">contract</span>.</h2>
+                    <p class="desc-doc" style="max-width:440px;">Provide basic spatial indices and functional constraints below. We will provide a comprehensive strategic deployment model without continuous sales outreach metrics.</p>
+                </div>
+                <div class="col-lg-5 offset-lg-1 fade-up delay-1">
+                    <form class="form-doc" action="#" method="POST">
+                        <div class="mb-4">
+                            <label class="form-label" for="cta-name">Full Name</label>
+                            <input type="text" class="form-control" id="cta-name" placeholder="Jordan Ellis" required />
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label" for="cta-email">Email Address</label>
+                            <input type="email" class="form-control" id="cta-email" placeholder="jordan@email.com" required />
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label" for="cta-location">Property Location</label>
+                            <input type="text" class="form-control" id="cta-location" placeholder="City, State" required />
+                        </div>
+                        <button type="submit" class="btn-doc on-dark filled w-100 justify-content-center mt-3">Request Consultation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+<?php require 'componants/footer.php'; ?>
+
+    <!-- Bootstrap Bundle JS Execution Context -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        (() => {
+            "use strict";
+
+            // Global Performance Scroll Monitors
+            const navbar = document.querySelector('.navbar-luxury');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 30) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            }, { passive: true });
+
+            // Element Intersection Inbound Observers (Fade-Up)
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('show');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.05, rootMargin: '0px 0px -40px 0px' });
+            
+            document.querySelectorAll('.fade-up').forEach(el => revealObserver.observe(el));
+
+            // Run-time Wayfinding Index Rail Activation Logic
+            const railMarks = document.querySelectorAll('.rail-mark');
+            if (railMarks.length && window.matchMedia('(min-width: 1401px)').matches) {
+                const railObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        const id = entry.target.getAttribute('id');
+                        const mark = document.querySelector(`.rail-mark[data-section="${id}"]`);
+                        if (mark && entry.isIntersecting) {
+                            railMarks.forEach(m => m.classList.remove('is-active'));
+                            mark.classList.add('is-active');
+                        }
+                    });
+                }, { threshold: 0.2, rootMargin: '-25% 0px -45% 0px' });
+                
+                document.querySelectorAll('section[id]').forEach(s => railObserver.observe(s));
+            }
+
+            // Interactive List Media Overlay Tracking Mechanics
+            const list = document.getElementById('capabilityList');
+            const preview = document.getElementById('capabilityPreview');
+            const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+            if (list && preview && finePointer) {
+                const rows = list.querySelectorAll('.capability-row');
+                
+                rows.forEach(row => {
+                    row.addEventListener('mouseenter', () => {
+                        const imgSrc = row.getAttribute('data-preview');
+                        preview.style.backgroundImage = `url('${imgSrc}')`;
+                        preview.classList.add('is-visible');
+                    });
+                    
+                    row.addEventListener('mouseleave', () => {
+                        preview.classList.remove('is-visible');
+                    });
+                });
+
+                list.addEventListener('mousemove', (e) => {
+                    const bounds = list.getBoundingClientRect();
+                    const xCoordinate = e.clientX - bounds.left;
+                    const yCoordinate = e.clientY - bounds.top;
+                    
+                    preview.style.left = `${xCoordinate}px`;
+                    preview.style.top = `${yCoordinate}px`;
+                }, { passive: true });
+            }
+        })();
+    </script>
+
+<script>
+        (function() {
+            'use strict';
+
+            // Wait for DOM to be ready
+            document.addEventListener('DOMContentLoaded', function() {
+
+                // Select all accordion buttons (with data-target)
+                const buttons = document.querySelectorAll('.faq-doc .accordion-button');
+
+                buttons.forEach(function(button) {
+                    button.addEventListener('click', function(e) {
+                        const targetId = this.getAttribute('data-target');
+                        if (!targetId) return;
+
+                        const target = document.querySelector(targetId);
+                        if (!target) return;
+
+                        // Get the parent accordion container (for exclusive accordion)
+                        const parent = target.closest('.accordion');
+                        const isCurrentlyOpen = target.classList.contains('show');
+
+                        // If parent exists, close all siblings
+                        if (parent) {
+                            const allCollapses = parent.querySelectorAll('.accordion-collapse');
+                            allCollapses.forEach(function(collapse) {
+                                if (collapse !== target && collapse.classList.contains('show')) {
+                                    // Close sibling
+                                    collapse.classList.remove('show');
+                                    collapse.style.height = '0px';
+                                    const siblingBtn = collapse.closest('.accordion-item').querySelector('.accordion-button');
+                                    if (siblingBtn) {
+                                        siblingBtn.setAttribute('aria-expanded', 'false');
+                                    }
+                                }
+                            });
+                        }
+
+                        // Toggle the clicked one
+                        if (isCurrentlyOpen) {
+                            // Close
+                            target.classList.remove('show');
+                            target.style.height = '0px';
+                            this.setAttribute('aria-expanded', 'false');
+                        } else {
+                            // Open: set height to auto (we'll compute scrollHeight)
+                            target.classList.add('show');
+                            const height = target.scrollHeight + 'px';
+                            target.style.height = height;
+                            this.setAttribute('aria-expanded', 'true');
+                        }
+                    });
+                });
+
+                // On window resize, recalculate heights for open items
+                window.addEventListener('resize', function() {
+                    const openCollapses = document.querySelectorAll('.faq-doc .accordion-collapse.show');
+                    openCollapses.forEach(function(collapse) {
+                        collapse.style.height = collapse.scrollHeight + 'px';
+                    });
+                });
+
+                // Initialize: set height for any already-open items (if any)
+                // But all start collapsed, so nothing needed.
+            });
+
+        })();
+    </script>
+</body>
+</html>
